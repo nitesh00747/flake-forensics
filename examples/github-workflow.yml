@@ -1,0 +1,32 @@
+# Example: Playwright suite on GitHub Actions with Flake Forensics.
+name: e2e
+on:
+  schedule: [{ cron: '0 6 * * *' }]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .flake-forensics
+          key: flake-forensics-${{ github.run_id }}
+          restore-keys: flake-forensics-
+      - run: npm ci && npx playwright install --with-deps
+      - run: npx playwright test --reporter=junit
+        env: { PLAYWRIGHT_JUNIT_OUTPUT_NAME: results/junit.xml }
+        continue-on-error: true
+      - uses: nitesh00747/flake-forensics@main
+        if: always()
+        with:
+          test-results: results
+          fail-on: high
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

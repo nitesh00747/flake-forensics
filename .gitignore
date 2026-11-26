@@ -1,0 +1,12 @@
+node_modules/
+/dist/
+dist-extension/
+*.vsix
+flake-forensics-report/
+demo/output/
+.flake-forensics/
+ado-extension/FlakeForensicsV0/cli/
+ado-extension/FlakeForensicsV0/index.js
+.env
+
+demo/cucumber/output/

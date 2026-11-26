@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 1,
+  "id": "flake-forensics",
+  "name": "Flake Forensics",
+  "version": "0.1.0",
+  "publisher": "REPLACE-WITH-YOUR-PUBLISHER-ID",
+  "description": "Find flaky tests, prove why they are flaky, and open validated fix pull requests.",
+  "categories": ["Azure Pipelines"],
+  "targets": [{ "id": "Microsoft.VisualStudio.Services" }],
+  "tags": ["flaky tests", "test automation", "selenium", "playwright", "nunit", "reqnroll"],
+  "files": [{ "path": "FlakeForensicsV0" }],
+  "contributions": [
+    {
+      "id": "flake-forensics-task",
+      "type": "ms.vss-distributed-task.task",
+      "targets": ["ms.vss-distributed-task.tasks"],
+      "properties": { "name": "FlakeForensicsV0" }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "flake-forensics",
+  "version": "0.3.0",
+  "description": "Find flaky tests, prove why they are flaky, and fix them properly. Playwright, Cypress, Selenium, WebdriverIO, TestCafe, Cucumber, pytest, NUnit/JUnit.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "flake-forensics": "plugins/flake-forensics/dist/flake-forensics.cjs"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "plugins/flake-forensics/dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && npm run bundle",
+    "dev": "tsx src/cli.ts",
+    "test": "node --import tsx --test test/core.test.ts test/azure-devops.test.ts test/frameworks.test.ts test/bdd-formats.test.ts",
+    "demo:data": "tsx scripts/make-demo.ts",
+    "demo": "tsx src/cli.ts analyze demo/results --repo demo/sample-repo --out demo/output",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "bundle": "esbuild src/cli.ts --bundle --platform=node --target=node20 --format=cjs --legal-comments=none --outfile=plugins/flake-forensics/dist/flake-forensics.cjs",
+    "demo:bdd": "tsx scripts/make-demo-cucumber.ts && tsx src/cli.ts analyze demo/cucumber/results --repo demo/cucumber/sample-repo --out demo/cucumber/output"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "0.39.0",
+    "commander": "12.1.0",
+    "fast-xml-parser": "4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.9.0",
+    "esbuild": "0.23.1",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nitesh00747/flake-forensics.git"
+  },
+  "homepage": "https://github.com/nitesh00747/flake-forensics#readme",
+  "author": "Nitesh Guleria"
+}

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="0f1a2b3c-4d5e-4f60-8a7b-000000000081" name="nightly-3" runUser="vsts" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-13T02:00:00.000Z" queuing="2026-11-13T02:00:00.000Z" start="2026-11-13T02:00:00.000Z" finish="2026-11-13T02:00:49.352Z" />
+  <Results>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000058" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000057" testName="ChangePhone_Saves" computerName="build-agent-03" duration="00:00:02.3910000" startTime="2026-11-13T02:00:00.000Z" endTime="2026-11-13T02:00:02.391Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000005a" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000059" testName="Cart_AddItem_UpdatesTotal" computerName="build-agent-03" duration="00:00:01.2880000" startTime="2026-11-13T02:00:02.641Z" endTime="2026-11-13T02:00:03.929Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000005c" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000005b" testName="Cart_RemoveItem_UpdatesTotal" computerName="build-agent-03" duration="00:00:01.6850000" startTime="2026-11-13T02:00:04.179Z" endTime="2026-11-13T02:00:05.864Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000005e" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000005d" testName="Register_RequiredFields_Validated" computerName="build-agent-03" duration="00:00:02.0820000" startTime="2026-11-13T02:00:06.114Z" endTime="2026-11-13T02:00:08.196Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000060" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000005f" testName="Shipping_ZipOutsideRegion_Rejected" computerName="build-agent-03" duration="00:00:02.4790000" startTime="2026-11-13T02:00:08.446Z" endTime="2026-11-13T02:00:10.925Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000062" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000061" testName="Order_Invoices_Listed" computerName="build-agent-03" duration="00:00:01.3760000" startTime="2026-11-13T02:00:11.175Z" endTime="2026-11-13T02:00:12.551Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000064" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000063" testName="Reports_Page_Loads" computerName="build-agent-03" duration="00:00:01.7730000" startTime="2026-11-13T02:00:12.801Z" endTime="2026-11-13T02:00:14.574Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000066" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000065" testName="Account_Settings_Load" computerName="build-agent-03" duration="00:00:02.1700000" startTime="2026-11-13T02:00:14.824Z" endTime="2026-11-13T02:00:16.994Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000068" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000067" testName="Search_ByOrderNumber_FindsOrder" computerName="build-agent-03" duration="00:00:02.5670000" startTime="2026-11-13T02:00:17.244Z" endTime="2026-11-13T02:00:19.811Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000006a" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000069" testName="Login_WithValidUser_ShowsDashboard" computerName="build-agent-03" duration="00:00:04.2000000" startTime="2026-11-13T02:00:20.061Z" endTime="2026-11-13T02:00:24.261Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output><StdOut>[2026-11-13T02:00:20.061Z] Navigating to /login
+[2026-11-13T02:00:20.461Z] Submitting credentials for user qa.shopper
+[2026-11-13T02:00:20.861Z] Dashboard loaded in 2.1s</StdOut></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000006c" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000006b" testName="Dashboard_ShowsRecentOrders" computerName="build-agent-03" duration="00:00:03.1000000" startTime="2026-11-13T02:00:24.511Z" endTime="2026-11-13T02:00:27.611Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output><StdOut>[2026-11-13T02:00:24.511Z] Opening dashboard
+[2026-11-13T02:00:24.911Z] Recent orders rendered: 3 rows</StdOut></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000006e" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000006d" testName="ApplyCoupon_DiscountShown" computerName="build-agent-03" duration="00:00:02.6000000" startTime="2026-11-13T02:00:27.861Z" endTime="2026-11-13T02:00:30.461Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output><StdOut>[2026-11-13T02:00:27.861Z] Cart has 2 items
+[2026-11-13T02:00:28.261Z] Entering coupon SAVE10
+[2026-11-13T02:00:28.661Z] Discount applied: -$12.00</StdOut></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000070" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000006f" testName="CreateAccount_NewCustomer" computerName="build-agent-03" duration="00:00:01.8000000" startTime="2026-11-13T02:00:30.711Z" endTime="2026-11-13T02:00:32.511Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output><StdOut>[2026-11-13T02:00:30.711Z] Creating customer shopper.test@example.com
+[2026-11-13T02:00:31.111Z] Customer API returned 409 Conflict</StdOut><ErrorInfo><Message>Microsoft.Data.SqlClient.SqlException : Violation of UNIQUE KEY constraint 'UQ_Customer_Email'. Cannot insert duplicate key in object 'dbo.Customer'. The duplicate key value is (shopper.test@example.com).</Message><StackTrace>   at Contoso.Shop.Tests.Support.CustomerApi.Create(Customer c)
+   at Contoso.Shop.Tests.RegistrationTests.CreateAccount_NewCustomer() in /src/Tests/RegistrationTests.cs:line 19</StackTrace></ErrorInfo></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000072" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000071" testName="ExportPdf_Downloads" computerName="build-agent-03" duration="00:00:00.9000000" startTime="2026-11-13T02:00:32.761Z" endTime="2026-11-13T02:00:33.661Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output><StdOut>[2026-11-13T02:00:32.761Z] Starting Chrome</StdOut><ErrorInfo><Message>OpenQA.Selenium.WebDriverException : session not created: This version of ChromeDriver only supports Chrome version 129
+Current browser version is 131.0.6778.86</Message><StackTrace>   at Contoso.Shop.Tests.ReportsTests.ExportPdf_Downloads()</StackTrace></ErrorInfo></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000074" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000073" testName="Renewal_PriceCalculated" computerName="build-agent-03" duration="00:00:02.1000000" startTime="2026-11-13T02:00:33.911Z" endTime="2026-11-13T02:00:36.011Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output><StdOut>[2026-11-13T02:00:33.911Z] Requesting renewal price for S-55120
+[2026-11-13T02:00:34.311Z] Renewal price $171.40</StdOut></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000076" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000075" testName="Refund_FullAmount" computerName="build-agent-03" duration="00:00:02.0000000" startTime="2026-11-13T02:00:36.261Z" endTime="2026-11-13T02:00:38.261Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output><ErrorInfo><Message>  Expected: 120.00m
+  But was:  0.00m
+Refund amount was not credited</Message><StackTrace>   at Contoso.Shop.Tests.PaymentTests.Refund_FullAmount()</StackTrace></ErrorInfo></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000078" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000077" testName="Login_InvalidPassword_ShowsError" computerName="build-agent-03" duration="00:00:01.2000000" startTime="2026-11-13T02:00:38.511Z" endTime="2026-11-13T02:00:39.711Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000007a" testId="0f1a2b3c-4d5e-4f60-8a7b-000000000079" testName="Logout_ReturnsToHomePage" computerName="build-agent-03" duration="00:00:01.5970000" startTime="2026-11-13T02:00:39.961Z" endTime="2026-11-13T02:00:41.558Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000007c" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000007b" testName="ViewProfile_ShowsName" computerName="build-agent-03" duration="00:00:01.9940000" startTime="2026-11-13T02:00:41.808Z" endTime="2026-11-13T02:00:43.802Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-00000000007e" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000007d" testName="UpdateAddress_Persists" computerName="build-agent-03" duration="00:00:03.3000000" startTime="2026-11-13T02:00:44.052Z" endTime="2026-11-13T02:00:47.352Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output><StdOut>[2026-11-13T02:00:44.052Z] Opening profile
+[2026-11-13T02:00:44.452Z] Editing saved address
+[2026-11-13T02:00:44.852Z] Address saved</StdOut></Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0f1a2b3c-4d5e-4f60-8a7b-000000000080" testId="0f1a2b3c-4d5e-4f60-8a7b-00000000007f" testName="DeleteSavedAddresses" computerName="build-agent-03" duration="00:00:01.5000000" startTime="2026-11-13T02:00:47.602Z" endTime="2026-11-13T02:00:49.102Z" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d">
+      <Output></Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ChangePhone_Saves" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000057">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000058" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.ProfileTests" name="ChangePhone_Saves" />
+    </UnitTest>
+    <UnitTest name="Cart_AddItem_UpdatesTotal" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000059">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000005a" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.CheckoutTests" name="Cart_AddItem_UpdatesTotal" />
+    </UnitTest>
+    <UnitTest name="Cart_RemoveItem_UpdatesTotal" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000005b">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000005c" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.CheckoutTests" name="Cart_RemoveItem_UpdatesTotal" />
+    </UnitTest>
+    <UnitTest name="Register_RequiredFields_Validated" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000005d">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000005e" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.RegistrationTests" name="Register_RequiredFields_Validated" />
+    </UnitTest>
+    <UnitTest name="Shipping_ZipOutsideRegion_Rejected" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000005f">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000060" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.CheckoutTests" name="Shipping_ZipOutsideRegion_Rejected" />
+    </UnitTest>
+    <UnitTest name="Order_Invoices_Listed" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000061">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000062" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.OrderTests" name="Order_Invoices_Listed" />
+    </UnitTest>
+    <UnitTest name="Reports_Page_Loads" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000063">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000064" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.ReportsTests" name="Reports_Page_Loads" />
+    </UnitTest>
+    <UnitTest name="Account_Settings_Load" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000065">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000066" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.AccountTests" name="Account_Settings_Load" />
+    </UnitTest>
+    <UnitTest name="Search_ByOrderNumber_FindsOrder" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000067">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000068" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.SearchTests" name="Search_ByOrderNumber_FindsOrder" />
+    </UnitTest>
+    <UnitTest name="Login_WithValidUser_ShowsDashboard" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000069">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000006a" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.LoginTests" name="Login_WithValidUser_ShowsDashboard" />
+    </UnitTest>
+    <UnitTest name="Dashboard_ShowsRecentOrders" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000006b">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000006c" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.DashboardTests" name="Dashboard_ShowsRecentOrders" />
+    </UnitTest>
+    <UnitTest name="ApplyCoupon_DiscountShown" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000006d">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000006e" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.CheckoutTests" name="ApplyCoupon_DiscountShown" />
+    </UnitTest>
+    <UnitTest name="CreateAccount_NewCustomer" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000006f">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000070" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.RegistrationTests" name="CreateAccount_NewCustomer" />
+    </UnitTest>
+    <UnitTest name="ExportPdf_Downloads" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000071">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000072" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.ReportsTests" name="ExportPdf_Downloads" />
+    </UnitTest>
+    <UnitTest name="Renewal_PriceCalculated" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000073">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000074" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.SubscriptionTests" name="Renewal_PriceCalculated" />
+    </UnitTest>
+    <UnitTest name="Refund_FullAmount" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000075">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000076" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.PaymentTests" name="Refund_FullAmount" />
+    </UnitTest>
+    <UnitTest name="Login_InvalidPassword_ShowsError" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000077">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000078" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.LoginTests" name="Login_InvalidPassword_ShowsError" />
+    </UnitTest>
+    <UnitTest name="Logout_ReturnsToHomePage" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-000000000079">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000007a" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.LoginTests" name="Logout_ReturnsToHomePage" />
+    </UnitTest>
+    <UnitTest name="ViewProfile_ShowsName" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000007b">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000007c" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.ProfileTests" name="ViewProfile_ShowsName" />
+    </UnitTest>
+    <UnitTest name="UpdateAddress_Persists" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000007d">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-00000000007e" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.ProfileTests" name="UpdateAddress_Persists" />
+    </UnitTest>
+    <UnitTest name="DeleteSavedAddresses" storage="/src/bin/contoso.shop.tests.dll" id="0f1a2b3c-4d5e-4f60-8a7b-00000000007f">
+      <Execution id="0f1a2b3c-4d5e-4f60-8a7b-000000000080" />
+      <TestMethod codeBase="/src/bin/Contoso.Shop.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Contoso.Shop.Tests.AccountTests" name="DeleteSavedAddresses" />
+    </UnitTest>
+  </TestDefinitions>
+</TestRun>

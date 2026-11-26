@@ -1,0 +1,25 @@
+{
+  "name": "flake-forensics",
+  "displayName": "Flake Forensics",
+  "version": "0.3.0",
+  "description": "Find flaky tests from Azure DevOps or TRX / JUnit / Cucumber results, prove the root cause with pass-vs-fail evidence, and fix them in your own framework without sleeps, retries or bigger timeouts.",
+  "author": {
+    "name": "Nitesh Guleria",
+    "url": "https://github.com/nitesh00747"
+  },
+  "homepage": "https://github.com/nitesh00747/flake-forensics",
+  "repository": "https://github.com/nitesh00747/flake-forensics",
+  "license": "MIT",
+  "keywords": [
+    "flaky tests",
+    "test automation",
+    "playwright",
+    "cypress",
+    "selenium",
+    "webdriverio",
+    "testcafe",
+    "cucumber",
+    "pytest",
+    "azure devops"
+  ]
+}

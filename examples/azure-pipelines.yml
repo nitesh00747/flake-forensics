@@ -1,0 +1,53 @@
+# Example: nightly .NET / Selenium / Reqnroll suite with Flake Forensics.
+# The Cache@2 step keeps the run history between builds; that history is what
+# lets Flake Forensics see the same test pass and fail on the same commit.
+
+trigger: none
+schedules:
+  - cron: '0 6 * * *'
+    displayName: Nightly regression
+    branches: { include: [main] }
+    always: true
+
+pool:
+  vmImage: windows-latest
+
+variables:
+  FF_HISTORY: $(Pipeline.Workspace)/.flake-forensics/history.jsonl
+
+steps:
+  - task: Cache@2
+    displayName: Restore flaky-test history
+    inputs:
+      key: 'flake-forensics | "$(Agent.OS)" | "$(Build.SourceBranchName)" | "$(Build.BuildId)"'
+      restoreKeys: |
+        flake-forensics | "$(Agent.OS)" | "$(Build.SourceBranchName)"
+      path: $(Pipeline.Workspace)/.flake-forensics
+
+  - task: DotNetCoreCLI@2
+    displayName: Run UI tests
+    continueOnError: true
+    inputs:
+      command: test
+      projects: '**/*Tests.csproj'
+      arguments: '--logger trx --results-directory $(Agent.TempDirectory)/TestResults'
+      publishTestResults: true
+
+  - task: FlakeForensics@0
+    displayName: Flake Forensics
+    condition: always()
+    inputs:
+      testResults: '$(Agent.TempDirectory)/TestResults/*.trx'
+      historyFile: $(FF_HISTORY)
+      failOn: none
+      # Turn these on once you trust the analysis:
+      aiFix: false
+      verifyCommand: 'dotnet test --no-build --filter "FullyQualifiedName={test}"'
+      verifyRuns: 10
+      openPr: false
+    env:
+      ANTHROPIC_API_KEY: $(ANTHROPIC_API_KEY)   # secret pipeline variable
+      SYSTEM_ACCESSTOKEN: $(System.AccessToken) # needed for openPr
+
+  # Without installing the extension, you can run the CLI directly:
+  # - script: npx -y github:nitesh00747/flake-forensics analyze $(Agent.TempDirectory)/TestResults --history $(FF_HISTORY) --commit $(Build.SourceVersion) --repo $(Build.SourcesDirectory)

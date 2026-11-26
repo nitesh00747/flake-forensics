@@ -1,0 +1,474 @@
+[
+  {
+    "id": "checkout",
+    "uri": "features/checkout.feature",
+    "keyword": "Feature",
+    "name": "Checkout",
+    "line": 1,
+    "elements": [
+      {
+        "id": "checkout;place-an-order",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Place an order",
+        "type": "scenario",
+        "start_timestamp": "2026-11-18T03:00:00.000Z",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 150000000
+            }
+          },
+          {
+            "keyword": "Given ",
+            "name": "I am logged in as a customer",
+            "line": 7,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2100000000
+            }
+          },
+          {
+            "keyword": "When ",
+            "name": "I enter shipping zip \"33101\"",
+            "line": 8,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1800000000
+            }
+          },
+          {
+            "keyword": "And ",
+            "name": "I submit the order",
+            "line": 9,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4200000000
+            },
+            "output": [
+              "Pricing service responded in 2.4s"
+            ]
+          },
+          {
+            "keyword": "Then ",
+            "name": "I see the order total",
+            "line": 10,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 400000000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 80000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "checkout;apply-a-coupon",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Apply a coupon",
+        "type": "scenario",
+        "start_timestamp": "2026-11-18T03:00:09.000Z",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 150000000
+            }
+          },
+          {
+            "keyword": "Given ",
+            "name": "I am logged in as a customer",
+            "line": 12,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2100000000
+            }
+          },
+          {
+            "keyword": "Given ",
+            "name": "I have an item in the cart",
+            "line": 13,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 900000000
+            }
+          },
+          {
+            "keyword": "When ",
+            "name": "I apply coupon \"SAVE10\"",
+            "line": 14,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1200000000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "the discount is shown",
+            "line": 15,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 300000000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 80000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "checkout;register-a-new-customer",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "Register a new customer",
+        "type": "scenario",
+        "start_timestamp": "2026-11-18T03:00:14.000Z",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 150000000
+            }
+          },
+          {
+            "keyword": "Given ",
+            "name": "I am logged in as a customer",
+            "line": 17,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2100000000
+            }
+          },
+          {
+            "keyword": "When ",
+            "name": "I register a new customer",
+            "line": 18,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:38"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 700000000,
+              "error_message": "Error: Request failed with status code 409: customer shopper.test@example.com already exists"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "the customer is saved",
+            "line": 19,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:42"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 80000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "checkout;subscription-renewal-price-is-calculated",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "Subscription renewal price is calculated",
+        "type": "scenario",
+        "start_timestamp": "2026-11-18T03:00:17.600Z",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 150000000
+            }
+          },
+          {
+            "keyword": "Given ",
+            "name": "I am logged in as a customer",
+            "line": 21,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2100000000
+            }
+          },
+          {
+            "keyword": "When ",
+            "name": "I request the renewal price for subscription \"S-55120\"",
+            "line": 22,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:46"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 900000000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "I see the renewal price",
+            "line": 23,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 100000000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 80000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "checkout;cancel-an-order",
+        "keyword": "Scenario",
+        "line": 24,
+        "name": "Cancel an order",
+        "type": "scenario",
+        "start_timestamp": "2026-11-18T03:00:21.200Z",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 150000000
+            }
+          },
+          {
+            "keyword": "Given ",
+            "name": "I am logged in as a customer",
+            "line": 25,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2100000000
+            }
+          },
+          {
+            "keyword": "When ",
+            "name": "I cancel order \"O-55120\"",
+            "line": 26,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 800000000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "the refund is shown",
+            "line": 27,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:58"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 200000000,
+              "error_message": "AssertionError: expected 0 to deeply equal 120"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 80000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "checkout;shipping-region-for-zip",
+        "keyword": "Scenario Outline",
+        "line": 35,
+        "name": "Shipping region for zip",
+        "type": "scenario",
+        "start_timestamp": "2026-11-18T03:00:24.800Z",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 150000000
+            }
+          },
+          {
+            "keyword": "Given ",
+            "name": "I am logged in as a customer",
+            "line": 36,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2100000000
+            }
+          },
+          {
+            "keyword": "When ",
+            "name": "I enter shipping zip \"33101\"",
+            "line": 37,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1700000000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "the region is \"South\"",
+            "line": 38,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:62"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 200000000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 80000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "checkout;shipping-region-for-zip",
+        "keyword": "Scenario Outline",
+        "line": 36,
+        "name": "Shipping region for zip",
+        "type": "scenario",
+        "start_timestamp": "2026-11-18T03:00:29.300Z",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 150000000
+            }
+          },
+          {
+            "keyword": "Given ",
+            "name": "I am logged in as a customer",
+            "line": 37,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2100000000
+            }
+          },
+          {
+            "keyword": "When ",
+            "name": "I enter shipping zip \"98101\"",
+            "line": 38,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1700000000
+            }
+          },
+          {
+            "keyword": "Then ",
+            "name": "the region is \"West\"",
+            "line": 39,
+            "match": {
+              "location": "features/step_definitions/checkout.steps.js:62"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 200000000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 80000000
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

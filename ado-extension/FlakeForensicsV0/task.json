@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Microsoft/azure-pipelines-task-lib/master/tasks.schema.json",
+  "id": "6b0f5c7e-2f4d-4b8e-9a51-3d7c1e0a9f42",
+  "name": "FlakeForensics",
+  "friendlyName": "Flake Forensics",
+  "description": "Find flaky tests, explain why they are flaky, and open validated fix pull requests.",
+  "helpMarkDown": "Reads TRX / JUnit results, keeps a run history, classifies the root cause of each flaky test and (optionally) opens a draft PR with an AI fix that passed repeated verification.",
+  "category": "Test",
+  "author": "Flake Forensics",
+  "version": { "Major": 0, "Minor": 1, "Patch": 0 },
+  "instanceNameFormat": "Flake Forensics",
+  "minimumAgentVersion": "3.232.1",
+  "inputs": [
+    { "name": "testResults", "type": "string", "label": "Test results", "defaultValue": "$(Agent.TempDirectory)/**/*.trx", "required": true, "helpMarkDown": "Folder or file(s) with TRX or JUnit XML. Separate several with new lines. Globs allowed." },
+    { "name": "historyFile", "type": "string", "label": "History file", "defaultValue": "$(Pipeline.Workspace)/.flake-forensics/history.jsonl", "required": false, "helpMarkDown": "JSONL run history. Persist it between builds with the Cache@2 task so analysis sees past runs." },
+    { "name": "repoRoot", "type": "string", "label": "Repository root", "defaultValue": "$(Build.SourcesDirectory)", "required": false },
+    { "name": "failOn", "type": "pickList", "label": "Fail the build on", "defaultValue": "none", "options": { "none": "Never", "high": "High severity flaky tests", "medium": "Medium or higher", "low": "Any flaky test" } },
+    { "name": "aiFix", "type": "boolean", "label": "Generate AI fixes", "defaultValue": "false", "helpMarkDown": "Uses Claude to write a patch. Needs the ANTHROPIC_API_KEY environment variable (map a secret variable)." },
+    { "name": "maxFixes", "type": "string", "label": "Maximum fixes per run", "defaultValue": "3", "visibleRule": "aiFix = true" },
+    { "name": "verifyCommand", "type": "string", "label": "Verification command", "defaultValue": "dotnet test --no-build --filter \"FullyQualifiedName={test}\"", "visibleRule": "aiFix = true", "helpMarkDown": "Runs one test. {test} = full test name, {name} = method name." },
+    { "name": "verifyRuns", "type": "string", "label": "Verification runs", "defaultValue": "10", "visibleRule": "aiFix = true" },
+    { "name": "openPr", "type": "boolean", "label": "Open draft pull requests", "defaultValue": "false", "visibleRule": "aiFix = true", "helpMarkDown": "Needs System.AccessToken mapped into the task env and 'Contribute' + 'Create branch' + 'Contribute to pull requests' for the build service." },
+    { "name": "model", "type": "string", "label": "Claude model", "defaultValue": "claude-sonnet-5-5", "visibleRule": "aiFix = true" }
+  ],
+  "execution": {
+    "Node20_1": { "target": "index.js", "argumentFormat": "" }
+  }
+}

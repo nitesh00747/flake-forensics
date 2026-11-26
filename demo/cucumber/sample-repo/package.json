@@ -1,0 +1,11 @@
+{
+  "name": "shop-ui-tests",
+  "private": true,
+  "scripts": {
+    "test:ui": "cucumber-js --format json:reports/cucumber.json"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "10.8.0",
+    "testcafe": "3.6.2"
+  }
+}

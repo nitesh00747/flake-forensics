@@ -1,0 +1,15 @@
+{
+  "name": "flake-forensics",
+  "description": "Flaky test detective for Claude Code",
+  "owner": {
+    "name": "Nitesh Guleria",
+    "url": "https://github.com/nitesh00747"
+  },
+  "plugins": [
+    {
+      "name": "flake-forensics",
+      "source": "./plugins/flake-forensics",
+      "description": "Find flaky tests (Playwright, Cypress, Selenium, WebdriverIO, TestCafe, Cucumber, pytest, .NET), prove the root cause, and fix them properly"
+    }
+  ]
+}

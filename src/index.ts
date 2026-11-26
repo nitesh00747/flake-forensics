@@ -1,0 +1,16 @@
+export * from './types.js';
+export { loadRun, loadRuns, findResultFiles, parseTrx, parseJUnit, parseCucumber } from './parsers/index.js';
+export * as frameworks from './frameworks/index.js';
+export { analyse } from './analysis/detector.js';
+export { classify } from './analysis/classifier.js';
+export { computeDivergence } from './analysis/divergence.js';
+export { wilson } from './analysis/stats.js';
+export { checkPatch, findAntiPatterns } from './fix/guardrails.js';
+export { locateTest } from './fix/source-locator.js';
+export { ruleBasedSuggestion } from './fix/suggestions.js';
+export { generateAiFix } from './fix/ai-fixer.js';
+export { applyPatch, verify, patchToDiff } from './fix/apply.js';
+export { openPullRequest } from './integrations/pull-request.js';
+export { runAnalysis, writeReports } from './pipeline.js';
+export { toHtml } from './report/html.js';
+export { toMarkdown } from './report/markdown.js';

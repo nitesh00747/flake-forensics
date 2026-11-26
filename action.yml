@@ -1,0 +1,62 @@
+name: Flake Forensics
+description: Find flaky tests, explain why they are flaky, and open validated fix pull requests.
+branding:
+  icon: search
+  color: orange
+inputs:
+  test-results:
+    description: Folder(s) or file(s) with TRX / JUnit XML / Cucumber JSON / Cucumber Messages, space separated
+    required: true
+  history-file:
+    description: JSONL run history. Persist with actions/cache so analysis sees past runs.
+    default: .flake-forensics/history.jsonl
+  fail-on:
+    description: none | low | medium | high
+    default: none
+  ai-fix:
+    description: Generate AI fixes with Claude (needs ANTHROPIC_API_KEY env)
+    default: 'false'
+  verify-command:
+    description: Command that runs a single test, or "auto"; {test} {name} {title} {titleRe} {file} {class} are substituted (shell-escaped)
+    default: ''
+  verify-runs:
+    description: Times the fixed test must pass in a row
+    default: '10'
+  open-pr:
+    description: Open draft PRs for verified fixes (needs GITHUB_TOKEN with contents + pull-requests write)
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 20
+    - name: Run Flake Forensics
+      shell: bash
+      # Inputs go through env, never straight into the script, so a value can't inject shell code.
+      env:
+        FF_ACTION_PATH: ${{ github.action_path }}
+        FF_RESULTS: ${{ inputs.test-results }}
+        FF_HISTORY: ${{ inputs.history-file }}
+        FF_FAIL_ON: ${{ inputs.fail-on }}
+        FF_AI: ${{ inputs.ai-fix }}
+        FF_VERIFY: ${{ inputs.verify-command }}
+        FF_VERIFY_RUNS: ${{ inputs.verify-runs }}
+        FF_OPEN_PR: ${{ inputs.open-pr }}
+      run: |
+        CLI="$FF_ACTION_PATH/plugins/flake-forensics/dist/flake-forensics.cjs"
+        OUT="${RUNNER_TEMP}/flake-forensics"
+        read -r -a RESULTS <<< "$FF_RESULTS"
+        if [[ "$FF_AI" == "true" ]]; then
+          ARGS=(fix "${RESULTS[@]}" --repo . --out "$OUT" --history "$FF_HISTORY" --ai)
+          [[ -n "$FF_VERIFY" ]] && ARGS+=(--verify "$FF_VERIFY" --verify-runs "$FF_VERIFY_RUNS")
+          [[ "$FF_OPEN_PR" == "true" ]] && ARGS+=(--open-pr github)
+        else
+          ARGS=(analyze "${RESULTS[@]}" --repo . --out "$OUT" --history "$FF_HISTORY" --fail-on "$FF_FAIL_ON")
+        fi
+        set +e
+        node "$CLI" "${ARGS[@]}"
+        STATUS=$?
+        set -e
+        [[ -f "$OUT/flake-report.md" ]] && cat "$OUT/flake-report.md" >> "$GITHUB_STEP_SUMMARY"
+        exit $STATUS
